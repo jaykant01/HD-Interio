@@ -1,0 +1,67 @@
+<section
+  class="relative isolate flex min-h-[34rem] items-end overflow-hidden bg-black text-white -mt-20 h-svh"
+  aria-label="Featured rooms"
+>
+  @for (slide of slides; track slide.caption; let i = $index) {
+    <div
+      class="absolute inset-0 -z-10 transition-opacity duration-[1400ms]"
+      [class.opacity-0]="index() !== i"
+      aria-hidden="true"
+    >
+      @if (slide.file && index() === i) {
+        <video
+          #video
+          class="size-full object-cover"
+          [src]="slide.file"
+          [poster]="slide.image"
+          [muted]="true"
+          loop
+          playsinline
+        ></video>
+      } @else {
+        <img
+          class="size-full object-cover transition-transform duration-[7000ms] ease-out"
+          [class.scale-110]="index() === i"
+          [src]="slide.image"
+          alt=""
+          [attr.loading]="i ? 'lazy' : null"
+        />
+      }
+    </div>
+  }
+  <div class="absolute inset-0 -z-10 bg-linear-to-t from-black/85 via-black/35 to-black/10"></div>
+  <div class="wrap pb-8 sm:pb-12">
+    <h1 class="max-w-4xl text-[2.6rem] leading-[1.05] sm:text-7xl lg:text-8xl">
+      <span class="mask"><span class="rise">Rooms made for</span></span>
+      <span class="mask"><span class="rise [animation-delay:150ms]">the way you live.</span></span>
+    </h1>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a routerLink="/consultation" class="btn-light">Book consultation</a>
+      <a routerLink="/projects" class="btn-ghost">See past projects</a>
+    </div>
+    <div
+      class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/40 pt-4"
+    >
+      <p>{{ slides[index()].caption }}</p>
+      <div class="flex items-center gap-2">
+        @for (slide of slides; track slide.caption; let i = $index) {
+          <button
+            type="button"
+            class="py-3"
+            (click)="show(i)"
+            [attr.aria-label]="'Show slide ' + (i + 1)"
+            [attr.aria-current]="index() === i"
+          >
+            <span
+              class="block h-0.5 w-10 transition-colors"
+              [class]="index() === i ? 'bg-white' : 'bg-white/35'"
+            ></span>
+          </button>
+        }
+        <button type="button" class="ml-3 py-2 underline" (click)="playing.set(!playing())">
+          {{ playing() ? 'Pause' : 'Play' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

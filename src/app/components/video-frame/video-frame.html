@@ -1,0 +1,42 @@
+@if (playing() && video(); as v) {
+  @if (v.kind === 'file') {
+    <video
+      #player
+      tabindex="0"
+      class="size-full object-cover"
+      [src]="v.src"
+      controls
+      autoplay
+      playsinline
+    ></video>
+  } @else {
+    <iframe
+      #player
+      class="size-full"
+      [src]="embed()"
+      [title]="title()"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  }
+} @else {
+  <img class="size-full object-cover" [src]="poster()" alt="" />
+  @if (video()) {
+    <button
+      type="button"
+      class="absolute inset-0 grid place-items-center bg-black/20 focus-visible:-outline-offset-4 focus-visible:outline-cream"
+      (click)="play()"
+      [attr.aria-label]="'Play video: ' + title()"
+    >
+      <span
+        class="grid size-16 place-items-center rounded-full bg-cream text-2xl text-ink"
+        aria-hidden="true"
+      >▶</span
+      >
+    </button>
+  } @else {
+    <span class="absolute right-3 bottom-3 rounded-full bg-cream px-3 py-1 text-sm text-ink"
+    >Video coming soon</span
+    >
+  }
+}

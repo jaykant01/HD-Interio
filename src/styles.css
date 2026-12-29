@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Two brand colours. "black" and "white" are remapped so every existing class follows them. */
+  --color-black: #50252e;
+  --color-ink: #50252e;
+  --color-white: #f0ede4;
+  --color-cream: #e7e2d5; /* a slightly deeper ivory, to separate bands */
+  --font-sans: 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-display: 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-weight-bold: 500;
+  --font-weight-semibold: 500;
+  --text-base: 1.125rem;
+}
+
+@layer base {
+  body { @apply bg-white text-xl font-medium text-ink lining-nums antialiased; }
+  strong, b { @apply font-medium; }
+  h1, h2, h3 { @apply font-display font-normal; }
+  :focus-visible { @apply outline-3 outline-offset-2 outline-ink; }
+  .bg-ink :focus-visible, .bg-black :focus-visible { @apply outline-white; }
+  html { scroll-padding-top: 5rem; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center rounded-full border border-black bg-black px-7 py-3 font-medium text-white transition-colors hover:bg-white hover:text-black disabled:opacity-60; }
+  .btn-outline { @apply inline-flex items-center justify-center rounded-full border border-black px-7 py-3 font-medium transition-colors hover:bg-black hover:text-white; }
+  .btn-light { @apply inline-flex items-center justify-center rounded-full border border-white bg-white px-7 py-3 font-medium text-black transition-colors hover:bg-cream; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-full border border-white px-7 py-3 font-medium transition-colors hover:bg-white hover:text-black; }
+  .field { @apply mt-1 w-full rounded-xl border border-ink/50 bg-white px-4 py-3; }
+}
+
+/* Motion: headline rise on load, and a one-time fade-up as content scrolls into view. */
+.mask { display: block; overflow: hidden; padding-bottom: 0.18em; margin-bottom: -0.1em; }
+.rise { display: block; animation: rise 1s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+.fade-in { animation: fade 0.6s ease both; }
+.reveal { transition: opacity 0.7s ease, translate 0.7s ease; }
+.reveal-wait { opacity: 0; translate: 0 2rem; }
+@keyframes rise { from { transform: translateY(120%); } }
+@keyframes fade { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .reveal-wait { opacity: 1; translate: none; }
+}

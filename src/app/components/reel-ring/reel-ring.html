@@ -1,0 +1,64 @@
+<div
+  role="group"
+  aria-label="Project videos"
+  (focusin)="focus($event)"
+  (focusout)="focused.set(false)"
+>
+  <div
+    class="stage relative touch-pan-y overflow-hidden py-6 select-none"
+    (pointerleave)="release()"
+    (dragstart)="$event.preventDefault()"
+    (pointerdown)="press($event)"
+    (pointermove)="move($event)"
+    (pointerup)="release()"
+    (pointercancel)="release()"
+  >
+    <div
+      class="orbit"
+      [class.smooth]="paused() && !dragging()"
+      [style.transform]="'translateZ(calc(var(--radius) * -1)) rotateY(' + angle() + 'deg)'"
+    >
+      @for (reel of reels; track reel.title; let i = $index) {
+        <div
+          class="card"
+          (pointerenter)="hover($event, true)"
+          (pointerleave)="hover($event, false)"
+          [style.transform]="'rotateY(' + i * step + 'deg) translateZ(var(--radius))'"
+          [style.opacity]="1 - away(i) / 230"
+          [attr.inert]="away(i) > 75 ? '' : null"
+        >
+          <app-video-frame
+            [url]="reel.url"
+            [poster]="reel.poster"
+            [title]="reel.title"
+            (played)="show(i)"
+          />
+          <button
+            type="button"
+            class="mt-3 w-full text-center font-display text-2xl transition-opacity"
+            [class.opacity-0]="away(i) > 30"
+            (click)="show(i)"
+          >
+            {{ reel.title }}
+          </button>
+        </div>
+      }
+    </div>
+  </div>
+
+  <div class="mt-4 flex flex-wrap justify-center gap-3">
+    <button
+      type="button"
+      class="btn-ghost px-5!"
+      (click)="show((front() + reels.length - 1) % reels.length)"
+    >
+      Previous
+    </button>
+    <button type="button" class="btn-ghost min-w-24 px-5!" (click)="toggle()">
+      {{ paused() ? 'Rotate' : 'Stop' }}
+    </button>
+    <button type="button" class="btn-ghost px-5!" (click)="show((front() + 1) % reels.length)">
+      Next
+    </button>
+  </div>
+</div>

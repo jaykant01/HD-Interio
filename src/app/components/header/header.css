@@ -1,0 +1,31 @@
+/* Solid by default; see-through over photo headers (the "clear" state). */
+:host {
+  background-color: var(--color-white);
+  box-shadow: 0 1px 0 rgb(80 37 46 / 0.12);
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    color 0.3s ease;
+}
+
+:host(.clear) {
+  background-color: transparent;
+  background-image: linear-gradient(to bottom, rgb(80 37 46 / 0.8), transparent);
+  box-shadow: none;
+  color: var(--color-white);
+}
+
+:host(.clear) .logo-mark,
+:host(.clear) .btn {
+  background-color: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-black);
+}
+
+:host(.clear) #menu {
+  background-color: transparent;
+}
+
+:host(.clear) :focus-visible {
+  outline-color: var(--color-white);
+}

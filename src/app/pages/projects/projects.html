@@ -1,0 +1,28 @@
+<app-page-heading
+  heading="Spaces with a story"
+  [intro]="sample ? 'Sample projects and photographs, to be replaced with completed work.' : ''"
+/>
+<div class="wrap mt-10">
+  <div role="group" aria-label="Filter projects" class="flex flex-wrap gap-2">
+    @for (type of types; track type) {
+      <button
+        type="button"
+        [class]="filter() === type ? 'btn' : 'btn-outline'"
+        [attr.aria-pressed]="filter() === type"
+        (click)="filter.set(type)"
+      >
+        {{ type }}
+      </button>
+    }
+  </div>
+  <p class="sr-only" aria-live="polite">{{ visible().length }} projects shown</p>
+  <div class="mt-8 grid gap-x-8 gap-y-14 md:grid-cols-12">
+    @for (project of visible(); track project.name) {
+      <app-project-card
+        [class]="$index % 4 === 0 || $index % 4 === 3 ? 'md:col-span-7' : 'md:col-span-5'"
+        [project]="project"
+      />
+    }
+  </div>
+</div>
+<app-cta />

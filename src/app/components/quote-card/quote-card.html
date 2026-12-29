@@ -1,0 +1,11 @@
+<figure>
+  <div class="overflow-hidden rounded-3xl">
+    <img class="aspect-[16/10] w-full object-cover" [src]="item().image" alt="" loading="lazy" />
+  </div>
+  <div class="relative mx-4 -mt-14 rounded-2xl border border-black/15 bg-white p-6 sm:mx-8 sm:p-8">
+    <blockquote class="text-2xl leading-snug">“{{ item().quote }}”</blockquote>
+    <figcaption class="mt-4">
+      {{ item().name }}<span class="block text-base">{{ item().place }}</span>
+    </figcaption>
+  </div>
+</figure>

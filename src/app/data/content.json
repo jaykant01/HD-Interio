@@ -1,0 +1,220 @@
+{
+  "sampleContent": true,
+  "heroVideo": {
+    "title": "Inside an HD Interio home",
+    "url": "",
+    "poster": "photos/lounge.jpg"
+  },
+  "reels": [
+    {
+      "title": "A kitchen that works harder",
+      "url": "",
+      "poster": "photos/kitchen.jpg"
+    },
+    {
+      "title": "Calm bedrooms, clever storage",
+      "url": "",
+      "poster": "photos/corner.jpg"
+    },
+    {
+      "title": "Workspaces people return to",
+      "url": "",
+      "poster": "photos/studio.jpg"
+    },
+    {
+      "title": "Living rooms with room to breathe",
+      "url": "",
+      "poster": "photos/sitting.jpg"
+    },
+    {
+      "title": "Dining for long evenings",
+      "url": "",
+      "poster": "photos/dining.jpg"
+    },
+    {
+      "title": "Open plans that still feel cosy",
+      "url": "",
+      "poster": "photos/family.jpg"
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Designed around routines",
+      "text": "We begin with how your day runs, then draw the rooms to suit it."
+    },
+    {
+      "title": "Clear costs in ₹",
+      "text": "An itemised estimate before work starts, with every material named."
+    },
+    {
+      "title": "One accountable team",
+      "text": "Design, carpentry, electrical and finishing are coordinated by a single lead."
+    }
+  ],
+  "process": [
+    {
+      "title": "Listen",
+      "duration": "Week 1",
+      "text": "A relaxed conversation about your space, habits, budget and the things you want to keep.",
+      "output": "Written design brief",
+      "image": "photos/lounge.jpg",
+      "yourPart": "Walk us through a normal day and share pictures you like.",
+      "icon": "M4 5h16v11H10l-4 4v-4H4zM8 9h8M8 12h5"
+    },
+    {
+      "title": "Measure",
+      "duration": "Week 2",
+      "text": "A site visit to record dimensions, light, services and structural limits.",
+      "output": "Site survey and floor plan",
+      "image": "photos/corner.jpg",
+      "yourPart": "Give us access to the site and any builder drawings.",
+      "icon": "M3 15 15 3l6 6L9 21zM7 11l2 2M10 8l2 2M13 5l2 2"
+    },
+    {
+      "title": "Imagine",
+      "duration": "Weeks 3–4",
+      "text": "Layouts, mood boards and 3D views, revised with you until the direction feels right.",
+      "output": "Approved design and itemised estimate",
+      "image": "photos/sitting.jpg",
+      "yourPart": "Tell us honestly what works and what does not.",
+      "icon": "M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3"
+    },
+    {
+      "title": "Make",
+      "duration": "Weeks 5–10",
+      "text": "Factory joinery and site work run in parallel, with a progress note every week.",
+      "output": "Weekly progress updates",
+      "image": "photos/studio.jpg",
+      "yourPart": "Join the site reviews and confirm finishes on time.",
+      "icon": "M14 4l6 6-3 1-3-3-1-3zM13 9 4 18l2 2 9-9"
+    },
+    {
+      "title": "Settle in",
+      "duration": "Week 11",
+      "text": "A room-by-room quality check, deep clean and walkthrough before the keys return to you.",
+      "output": "Handover file and care guide",
+      "image": "photos/family.jpg",
+      "yourPart": "Walk through every room with us and note anything to fix.",
+      "icon": "M4 11 12 4l8 7v9H4zM9 20v-6h6v6"
+    }
+  ],
+  "projects": [
+    {
+      "name": "The Courtyard Apartment",
+      "city": "Mumbai",
+      "type": "Home",
+      "size": "3 BHK",
+      "image": "photos/sitting.jpg",
+      "text": "Warm neutrals, an arched display wall and seating that opens up for guests."
+    },
+    {
+      "name": "Monsoon Kitchen",
+      "city": "Pune",
+      "type": "Kitchen",
+      "size": "140 sq ft",
+      "image": "photos/kitchen.jpg",
+      "text": "Moisture-resistant shutters, a tall pantry and a breakfast ledge by the window."
+    },
+    {
+      "name": "Quiet Suite",
+      "city": "Bengaluru",
+      "type": "Home",
+      "size": "Master bedroom",
+      "image": "photos/bedroom.jpg",
+      "text": "Full-height wardrobes and layered lighting for slow mornings."
+    },
+    {
+      "name": "Northlight Studio",
+      "city": "Hyderabad",
+      "type": "Office",
+      "size": "1,200 sq ft",
+      "image": "photos/office.jpg",
+      "text": "Shared desks, a glazed meeting nook and acoustic panelling."
+    },
+    {
+      "name": "Garden Dining",
+      "city": "Nashik",
+      "type": "Home",
+      "size": "Dining room",
+      "image": "photos/dining.jpg",
+      "text": "A round table, cane accents and a planter wall that softens the afternoon sun."
+    },
+    {
+      "name": "The Reading Corner",
+      "city": "Mumbai",
+      "type": "Office",
+      "size": "Home office",
+      "image": "photos/corner.jpg",
+      "text": "A compact library and desk built into an unused passage."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sample Client A",
+      "place": "3 BHK, Mumbai",
+      "quote": "Every drawing was explained in plain language, and the estimate matched what we finally paid.",
+      "image": "photos/sitting.jpg",
+      "video": ""
+    },
+    {
+      "name": "Sample Client B",
+      "place": "Kitchen, Pune",
+      "quote": "The weekly notes meant we never had to chase anyone. The kitchen is a pleasure to cook in.",
+      "image": "photos/kitchen.jpg",
+      "video": ""
+    },
+    {
+      "name": "Sample Client C",
+      "place": "Office, Hyderabad",
+      "quote": "The team planned the noisy work around our hours and handed over a tidy, finished space.",
+      "image": "photos/office.jpg",
+      "video": ""
+    },
+    {
+      "name": "Sample Client D",
+      "place": "Bedroom, Bengaluru",
+      "quote": "They kept my grandmother's cabinet and designed the whole room around it.",
+      "image": "photos/bedroom.jpg",
+      "video": ""
+    }
+  ],
+  "about": {
+    "story": "HD Interio designs homes and workplaces that feel personal and stay practical. We would rather ask one more question than hand you a catalogue.",
+    "values": [
+      {
+        "title": "Honest materials",
+        "text": "We say what each surface is, how it ages and how to look after it."
+      },
+      {
+        "title": "Space before style",
+        "text": "Movement, storage and light are settled first. Colour and texture follow."
+      },
+      {
+        "title": "Respect for what you own",
+        "text": "Heirlooms and favourite pieces are part of the plan, not an afterthought."
+      }
+    ]
+  },
+  "heroSlides": [
+    {
+      "image": "photos/living.jpg",
+      "video": "",
+      "caption": "Living rooms that hold a full house"
+    },
+    {
+      "image": "photos/dining.jpg",
+      "video": "",
+      "caption": "Dining corners worth lingering in"
+    },
+    {
+      "image": "photos/bedroom.jpg",
+      "video": "",
+      "caption": "Bedrooms that switch the day off"
+    }
+  ],
+  "compare": {
+    "image": "photos/family.jpg",
+    "title": "Drag to add the colour",
+    "text": "We settle layout and light first, then bring in colour and texture. Sample preview using one photograph."
+  }
+}

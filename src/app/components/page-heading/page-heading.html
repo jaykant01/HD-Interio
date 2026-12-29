@@ -1,0 +1,11 @@
+<div class="relative isolate flex min-h-[24rem] items-end bg-black text-white sm:min-h-[30rem]">
+  <img class="absolute inset-0 -z-10 size-full object-cover opacity-45" [src]="image()" alt="" />
+  <div class="wrap pt-28 pb-12">
+    <h1 class="max-w-4xl text-5xl leading-tight sm:text-7xl">
+      <span class="mask"
+      ><span class="rise">{{ heading() }}</span></span
+      >
+    </h1>
+    <p class="mt-4 max-w-2xl">{{ intro() }}</p>
+  </div>
+</div>

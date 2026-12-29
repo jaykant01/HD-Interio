@@ -1,0 +1,80 @@
+<div class="wrap">
+  <div class="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <p class="font-display text-3xl">HD Interio</p>
+      <p class="mt-3">
+        Homes and workplaces planned around your routines, drawn in detail and built by one team.
+      </p>
+    </div>
+    <nav aria-label="Footer">
+      <h2 class="text-2xl text-white">Explore</h2>
+      <ul class="mt-3 space-y-1">
+        @for (link of links; track link.path) {
+          <li>
+            <a [routerLink]="link.path" class="inline-block py-1 hover:underline">{{
+                link.label
+              }}</a>
+          </li>
+        }
+      </ul>
+    </nav>
+    <div>
+      <h2 class="text-2xl text-white">What we design</h2>
+      <ul class="mt-3 space-y-2">
+        @for (service of services; track service) {
+          <li>{{ service }}</li>
+        }
+      </ul>
+    </div>
+    <div>
+      <h2 class="text-2xl text-white">Get in touch</h2>
+      <address class="mt-3 space-y-2 not-italic">
+        @if (contact.phone) {
+          <p>
+            <a [href]="'tel:' + contact.phone">{{ contact.phone }}</a>
+          </p>
+        }
+        @if (contact.email) {
+          <p>
+            <a [href]="'mailto:' + contact.email">{{ contact.email }}</a>
+          </p>
+        }
+        @if (contact.city) {
+          <p>{{ contact.city }}</p>
+        }
+        @if (contact.hours) {
+          <p>{{ contact.hours }}</p>
+        }
+        <p>
+          <a routerLink="/consultation" class="underline underline-offset-4"
+          >Send us your requirements</a
+          >
+        </p>
+      </address>
+      @if (social.length) {
+        <ul class="mt-4 flex flex-wrap gap-4">
+          @for (item of social; track item.name) {
+            <li>
+              <a
+                [href]="item.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline underline-offset-4"
+              >{{ item.name }}</a
+              >
+            </li>
+          }
+        </ul>
+      }
+    </div>
+  </div>
+
+  <div
+    class="flex flex-wrap items-center justify-between gap-4 border-t border-white/25 py-6 text-base"
+  >
+    <p>© {{ year }} HD Interio. All rights reserved.</p>
+    <button type="button" class="py-2 underline underline-offset-4" (click)="toTop()">
+      Back to top
+    </button>
+  </div>
+</div>

@@ -1,0 +1,15 @@
+<a
+  href="#main"
+  class="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-white focus:p-3"
+  (click)="$event.preventDefault(); main.focus()"
+>Skip to content</a
+>
+<app-header />
+<main #main id="main" tabindex="-1"><router-outlet /></main>
+<app-footer />
+<a
+  routerLink="/consultation"
+  routerLinkActive="!hidden"
+  class="fixed top-1/2 right-0 z-10 hidden -translate-y-1/2 rounded-l-2xl border border-r-0 border-white/70 bg-black px-3 py-6 text-base text-white [writing-mode:vertical-rl] lg:block"
+>Book consultation</a
+>
